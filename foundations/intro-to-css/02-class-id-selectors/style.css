@@ -1,1 +1,20 @@
 /* Add CSS Styling */
+.odd-numbers {
+    background-color: rgb( 246, 102, 102 );
+    font-family: verdana, "DejaVu Sans", sans-serif;
+}
+
+#N2 {
+    color: rgb(72, 171, 252) ;
+    font-size: 32px;
+}
+
+#N4{
+    background-color: rgb( 51, 188, 51 );
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.odd-numbers.but-cooler{
+    font-size: 24px;
+}
